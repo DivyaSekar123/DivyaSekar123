@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="Divya Sekar GitHub Profile Banner">
+  <defs>
+    <linearGradient id="pbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="50%" stop-color="#111c33"/>
+      <stop offset="100%" stop-color="#0f2942"/>
+    </linearGradient>
+    <linearGradient id="ptitle" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="240" rx="16" fill="url(#pbg)"/>
+  <rect x="1.5" y="1.5" width="1197" height="237" rx="15" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <text x="56" y="92" fill="url(#ptitle)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="44" font-weight="800">Divya Sekar</text>
+  <text x="58" y="132" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="500">Senior Manager, IT Security &amp; Risk Management | GRC, FAIR, TPRM &amp; AI Governance</text>
+  <text x="58" y="164" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="15">Turning static compliance checklists into deterministic, evidence-backed risk engineering.</text>
+  <g transform="translate(58, 184)" font-family="ui-monospace, monospace" font-size="12.5">
+    <rect x="0" y="0" width="94" height="28" rx="6" fill="#0c4a6e" stroke="#38bdf8"/><text x="47" y="19" text-anchor="middle" fill="#7dd3fc" font-weight="700">CISA</text>
+    <rect x="106" y="0" width="94" height="28" rx="6" fill="#0c4a6e" stroke="#38bdf8"/><text x="153" y="19" text-anchor="middle" fill="#7dd3fc" font-weight="700">PCIP</text>
+    <rect x="212" y="0" width="104" height="28" rx="6" fill="#064e3b" stroke="#34d399"/><text x="264" y="19" text-anchor="middle" fill="#6ee7b7" font-weight="700">CAIGA</text>
+    <rect x="328" y="0" width="104" height="28" rx="6" fill="#064e3b" stroke="#34d399"/><text x="380" y="19" text-anchor="middle" fill="#6ee7b7" font-weight="700">CAISP</text>
+    <rect x="444" y="0" width="94" height="28" rx="6" fill="#312e81" stroke="#818cf8"/><text x="491" y="19" text-anchor="middle" fill="#c7d2fe" font-weight="700">AAIA</text>
+  </g>
+</svg>
