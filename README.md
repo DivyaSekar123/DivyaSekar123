@@ -23,6 +23,8 @@ My engineering focus is replacing static compliance spreadsheets and Day-1 quest
 
 ## Credentials
 
+<div align="center">
+
 | Certification | Credential ID | Validity |
 | --- | --- | --- |
 | **PCIP** (Payment Card Industry Professional) | `1008-160` | 07/2024 - 06/2027 |
@@ -31,8 +33,10 @@ My engineering focus is replacing static compliance spreadsheets and Day-1 quest
 | **CAISP** (Certified AI Security Professional) | `180678716` | 05/2026 - 04/2029 |
 | **AAIA** (Advanced AI Auditing) | `264351` | 08/2026 - 01/2030 |
 
+</div>
+
 ## Connect
 
 - **Location:** Frisco, TX
 - **Email:** `divyasekar@mycvcareer.com`
-- **LinkedIn:** [Add your LinkedIn URL here]
+- **LinkedIn:** http://linkedin.com/in/divyasek
